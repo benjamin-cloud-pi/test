@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-apii
+  description: prueba test
+  annotations:
+    github.com/project-slug: benjamin-cloud-pi/test-apii
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - python
+    - flask
+    - docker
+    - kubernetes
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/platform-team
+  system: system:default/platform
